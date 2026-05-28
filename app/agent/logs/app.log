@@ -1,0 +1,106 @@
+2026-05-23 14:39:25.783 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:12 - 开始抽取关键词
+2026-05-23 14:39:25.785 | INFO     | app.agent.nodes.recall_column:recall_column:12 - 开始召回字段信息
+2026-05-23 14:39:25.785 | INFO     | app.agent.nodes.recall_metric:recall_metric:12 - 开始召回指标信息
+2026-05-23 14:39:25.785 | INFO     | app.agent.nodes.recall_value:recall_value:12 - 开始召回字段取值信息
+2026-05-23 14:39:25.786 | INFO     | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:12 - 开始合并召回信息
+2026-05-23 14:39:25.787 | INFO     | app.agent.nodes.filter_metric:filter_metric:12 - 开始过滤指标信息
+2026-05-23 14:39:25.787 | INFO     | app.agent.nodes.filter_table:filter_table:12 - 开始过滤表格信息
+2026-05-23 14:39:25.788 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:12 - 开始添加额外上下文信息
+2026-05-23 14:39:25.789 | INFO     | app.agent.nodes.generate_sql:generate_sql:12 - 开始生成SQL
+2026-05-23 14:39:25.790 | INFO     | app.agent.nodes.validate_sql:validate_sql:12 - 开始校验SQL
+2026-05-23 14:40:44.133 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:12 - 开始抽取关键词
+2026-05-23 14:40:44.134 | INFO     | app.agent.nodes.recall_column:recall_column:12 - 开始召回字段信息
+2026-05-23 14:40:44.134 | INFO     | app.agent.nodes.recall_metric:recall_metric:12 - 开始召回指标信息
+2026-05-23 14:40:44.134 | INFO     | app.agent.nodes.recall_value:recall_value:12 - 开始召回字段取值信息
+2026-05-23 14:40:44.135 | INFO     | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:12 - 开始合并召回信息
+2026-05-23 14:40:44.136 | INFO     | app.agent.nodes.filter_metric:filter_metric:12 - 开始过滤指标信息
+2026-05-23 14:40:44.137 | INFO     | app.agent.nodes.filter_table:filter_table:12 - 开始过滤表格信息
+2026-05-23 14:40:44.137 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:12 - 开始添加额外上下文信息
+2026-05-23 14:40:44.138 | INFO     | app.agent.nodes.generate_sql:generate_sql:12 - 开始生成SQL
+2026-05-23 14:40:44.139 | INFO     | app.agent.nodes.validate_sql:validate_sql:12 - 开始校验SQL
+2026-05-23 14:40:44.142 | INFO     | app.agent.nodes.execute_sql:execute_sql:12 - 开始执行SQL
+2026-05-23 15:11:46.263 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-23 15:11:46.952 | INFO     | app.agent.nodes.recall_column:recall_column:12 - 开始召回字段信息
+2026-05-23 15:11:46.952 | INFO     | app.agent.nodes.recall_metric:recall_metric:12 - 开始召回指标信息
+2026-05-23 15:11:46.952 | INFO     | app.agent.nodes.recall_value:recall_value:12 - 开始召回字段取值信息
+2026-05-23 15:11:46.953 | INFO     | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:12 - 开始合并召回信息
+2026-05-23 15:11:46.954 | INFO     | app.agent.nodes.filter_metric:filter_metric:12 - 开始过滤指标信息
+2026-05-23 15:11:46.954 | INFO     | app.agent.nodes.filter_table:filter_table:12 - 开始过滤表格信息
+2026-05-23 15:11:46.955 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:12 - 开始添加额外上下文信息
+2026-05-23 15:11:46.955 | INFO     | app.agent.nodes.generate_sql:generate_sql:12 - 开始生成SQL
+2026-05-23 15:11:46.956 | INFO     | app.agent.nodes.validate_sql:validate_sql:12 - 开始校验SQL
+2026-05-23 15:11:46.957 | INFO     | app.agent.nodes.execute_sql:execute_sql:12 - 开始执行SQL
+2026-05-25 11:20:36.566 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-25 11:20:37.236 | INFO     | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-25 11:20:37.272 | INFO     | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-25 11:20:37.280 | INFO     | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-25 11:20:41.954 | ERROR    | app.agent.nodes.recall_value:recall_value:43 - 召回字段取值信息失败: 'ValueESRepository' object has no attribute 'search'
+2026-05-25 11:20:42.747 | ERROR    | app.agent.nodes.recall_column:recall_column:58 - 召回字段信息失败: All connection attempts failed
+2026-05-25 11:38:07.040 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-25 11:38:07.783 | INFO     | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-25 11:38:07.812 | INFO     | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-25 11:38:07.813 | INFO     | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-25 11:38:12.683 | ERROR    | app.agent.nodes.recall_metric:recall_metric:53 - 召回指标信息失败: 'MetricQdrantRepository' object has no attribute 'search'
+2026-05-25 11:40:12.628 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-25 11:40:13.337 | INFO     | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-25 11:40:13.338 | INFO     | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-25 11:40:13.338 | INFO     | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-25 11:40:22.110 | INFO     | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:12 - 开始合并召回信息
+2026-05-25 11:40:22.111 | INFO     | app.agent.nodes.filter_metric:filter_metric:12 - 开始过滤指标信息
+2026-05-25 11:40:22.111 | INFO     | app.agent.nodes.filter_table:filter_table:12 - 开始过滤表格信息
+2026-05-25 11:40:22.111 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:12 - 开始添加额外上下文信息
+2026-05-25 11:40:22.112 | INFO     | app.agent.nodes.generate_sql:generate_sql:12 - 开始生成SQL
+2026-05-25 11:40:22.112 | INFO     | app.agent.nodes.validate_sql:validate_sql:12 - 开始校验SQL
+2026-05-25 11:40:22.113 | INFO     | app.agent.nodes.execute_sql:execute_sql:12 - 开始执行SQL
+2026-05-25 15:42:12.335 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-25 15:42:13.066 | INFO     | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-25 15:42:13.079 | INFO     | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-25 15:42:13.087 | INFO     | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-25 15:42:26.539 | ERROR    | app.agent.nodes.recall_value:recall_value:43 - 召回字段取值信息失败: Connection error.
+2026-05-25 15:42:26.663 | ERROR    | app.agent.nodes.recall_metric:recall_metric:53 - 召回指标信息失败: Connection error.
+2026-05-25 15:43:56.793 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-25 15:43:57.488 | INFO     | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-25 15:43:57.488 | INFO     | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-25 15:43:57.488 | INFO     | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-25 15:44:06.199 | INFO     | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:15 - 开始合并召回信息
+2026-05-25 15:44:08.281 | ERROR    | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:98 - 合并召回信息失败: (asyncmy.errors.OperationalError) (2003, "Can't connect to MySQL server on '192.168.6.101' ([WinError 1225] 远程计算机拒绝网络连接。)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-05-25 15:44:08.281 | INFO     | app.agent.nodes.filter_metric:filter_metric:12 - 开始过滤指标信息
+2026-05-25 15:44:08.281 | INFO     | app.agent.nodes.filter_table:filter_table:12 - 开始过滤表格信息
+2026-05-25 15:44:08.282 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:12 - 开始添加额外上下文信息
+2026-05-25 15:44:08.283 | INFO     | app.agent.nodes.generate_sql:generate_sql:12 - 开始生成SQL
+2026-05-25 15:44:08.283 | INFO     | app.agent.nodes.validate_sql:validate_sql:12 - 开始校验SQL
+2026-05-25 15:44:08.284 | INFO     | app.agent.nodes.execute_sql:execute_sql:12 - 开始执行SQL
+2026-05-25 15:44:44.658 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-25 15:44:45.356 | INFO     | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-25 15:44:45.356 | INFO     | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-25 15:44:45.357 | INFO     | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-25 15:44:52.334 | INFO     | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:15 - 开始合并召回信息
+2026-05-25 15:44:52.469 | INFO     | app.agent.nodes.filter_metric:filter_metric:12 - 开始过滤指标信息
+2026-05-25 15:44:52.469 | INFO     | app.agent.nodes.filter_table:filter_table:12 - 开始过滤表格信息
+2026-05-25 15:44:52.471 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:12 - 开始添加额外上下文信息
+2026-05-25 15:44:52.471 | INFO     | app.agent.nodes.generate_sql:generate_sql:12 - 开始生成SQL
+2026-05-25 15:44:52.471 | INFO     | app.agent.nodes.validate_sql:validate_sql:12 - 开始校验SQL
+2026-05-25 15:44:52.472 | INFO     | app.agent.nodes.execute_sql:execute_sql:12 - 开始执行SQL
+2026-05-26 16:15:52.392 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-26 16:15:53.112 | INFO     | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-26 16:15:53.149 | INFO     | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-26 16:15:53.158 | INFO     | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-26 16:16:06.595 | ERROR    | app.agent.nodes.recall_column:recall_column:58 - 召回字段信息失败: Connection error.
+2026-05-26 16:18:54.754 | INFO     | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-26 16:18:55.468 | INFO     | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-26 16:18:55.469 | INFO     | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-26 16:18:55.469 | INFO     | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-26 16:19:20.725 | INFO     | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:15 - 开始合并召回信息
+2026-05-26 16:19:23.150 | INFO     | app.agent.nodes.filter_metric:filter_metric:35 - 开始过滤指标信息
+2026-05-26 16:19:28.221 | INFO     | app.agent.nodes.filter_table:filter_table:51 - 开始过滤表格信息
+2026-05-26 16:19:28.231 | INFO     | app.agent.nodes.add_extra_context:add_extra_context:33 - 开始添加额外上下文信息
+2026-05-26 16:19:35.368 | INFO     | app.agent.nodes.generate_sql:generate_sql:40 - 开始生成SQL
+2026-05-26 16:19:35.369 | INFO     | app.agent.nodes.validate_sql:validate_sql:12 - 开始校验SQL
+2026-05-26 16:19:35.391 | INFO     | app.agent.nodes.execute_sql:execute_sql:17 - 开始执行SQL
+2026-05-26 16:32:32.327 | INFO     | request_id - 1 | app.agent.nodes.extract_keywords:extract_keywords:13 - 开始抽取关键词
+2026-05-26 16:32:33.059 | INFO     | request_id - 1 | app.agent.nodes.recall_column:recall_column:18 - 开始召回字段信息
+2026-05-26 16:32:33.089 | INFO     | request_id - 1 | app.agent.nodes.recall_metric:recall_metric:18 - 开始召回指标信息
+2026-05-26 16:32:33.090 | INFO     | request_id - 1 | app.agent.nodes.recall_value:recall_value:18 - 开始召回字段取值信息
+2026-05-26 16:32:49.958 | INFO     | request_id - 1 | app.agent.nodes.merge_retrieved_info:merge_retrieved_info:15 - 开始合并召回信息
+2026-05-26 16:32:52.172 | INFO     | request_id - 1 | app.agent.nodes.filter_metric:filter_metric:35 - 开始过滤指标信息
